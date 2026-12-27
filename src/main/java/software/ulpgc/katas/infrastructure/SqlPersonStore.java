@@ -84,6 +84,7 @@ public class SqlPersonStore implements PersonStore {
         addPersonStatement.execute();
     }
 
+    @Override
     public void close()  {
         try {
             statement.close();
