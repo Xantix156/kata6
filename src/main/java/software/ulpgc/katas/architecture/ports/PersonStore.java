@@ -9,5 +9,5 @@ public interface PersonStore extends Closeable {
     void store(Person person);
     void store(List<Person> personList);
     Person load(int id);
-    List<Person> loadall();
+    List<Person> loadAll();
 }
